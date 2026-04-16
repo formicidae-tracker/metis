@@ -1,16 +1,15 @@
 [project]
 name = "fort-metis"
-version = "0.0.1"
+dynamic = ["version"]
 description = "Active learning pipeline for social insect tracking"
 readme = "README.md"
 requires-python = ">=3.10"
-license = { file = "LICENSE" }
+license = "GPL-3.0-or-later"
 authors = [
   { name = "Alexandre Tuleu", email = "alexandre.tuleu.2005@polytechnique.org" }
 ]
 
 classifiers = [
-  "License :: OSI Approved :: GNU Lesser General Public License v3 (LGPLv3)",
   "Programming Language :: Python :: 3",
   "Programming Language :: Python :: 3 :: Only",
   "Programming Language :: Python :: 3.10",
@@ -30,7 +29,7 @@ dev = [
 ]
 
 [build-system]
-requires = ["setuptools>=68", "wheel"]
+requires = ["setuptools>=80", "wheel", "setuptools-scm>=8"]
 build-backend = "setuptools.build_meta"
 
 [tool.black]
@@ -41,6 +40,9 @@ unstable = true
 
 [tool.setuptools]
 package-dir = { "" = "src" }
+
+[tool.setuptools_scm]
+version_file = "src/fort_metis/_version.py"
 
 [tool.setuptools.packages.find]
 where = ["src"]

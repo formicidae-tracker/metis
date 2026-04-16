@@ -1,2 +1,4 @@
 /src/fort_metis.egg-info/
 /src/fort_metis/__pycache__/
+/dist/
+src/fort_metis/_version.py
