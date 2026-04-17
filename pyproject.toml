@@ -1,6 +1,5 @@
 [project]
-name = "fort-metis"
-dynamic = ["version"]
+name = "formicidae-tracker-metis"
 description = "Active learning pipeline for social insect tracking"
 readme = "README.md"
 requires-python = ">=3.10"
@@ -8,6 +7,7 @@ license = "GPL-3.0-or-later"
 authors = [
   { name = "Alexandre Tuleu", email = "alexandre.tuleu.2005@polytechnique.org" }
 ]
+dynamic = ["version"]
 
 classifiers = [
   "Programming Language :: Python :: 3",
@@ -17,7 +17,7 @@ classifiers = [
   "Programming Language :: Python :: 3.12",
 ]
 
-dependencies = ["typer"]
+dependencies = ["formicidae-tracker-myrmidon>0.9.0", "typer"]
 
 [project.scripts]
 metis = "fort_metis.cli:app"
@@ -29,7 +29,7 @@ dev = [
 ]
 
 [build-system]
-requires = ["setuptools>=80", "wheel", "setuptools-scm>=8"]
+requires = ["setuptools>=80", "setuptools-scm>=8", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [tool.black]
@@ -41,8 +41,8 @@ unstable = true
 [tool.setuptools]
 package-dir = { "" = "src" }
 
-[tool.setuptools_scm]
-version_file = "src/fort_metis/_version.py"
-
 [tool.setuptools.packages.find]
 where = ["src"]
+
+[tool.setuptools_scm]
+version_file = "src/fort_metis/_version.py"
